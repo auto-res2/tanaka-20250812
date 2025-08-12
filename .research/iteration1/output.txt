@@ -1,0 +1,16 @@
+Running data preprocessing step...
+Starting data preprocessing...
+Preprocessed data saved to data/preprocessed_prompts.csv
+Starting model training...
+Starting training AutoCoDA-XL controller on device: cpu
+Epoch 1/5 - Loss: 1.3552
+Epoch 2/5 - Loss: 1.3513
+Epoch 3/5 - Loss: 1.3474
+Epoch 4/5 - Loss: 1.3435
+Epoch 5/5 - Loss: 1.3397
+Model saved to models/autocoda_controller.pt
+Starting model evaluation...
+Starting evaluation on device: cpu
+Evaluation metrics saved to data/evaluation_metrics.csv
+Evaluation plot saved to .research/iteration1/images/evaluation_plot.pdf
+Experiment completed successfully!
