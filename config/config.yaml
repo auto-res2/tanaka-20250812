@@ -1,0 +1,25 @@
+# File: config/config.yaml
+# Configuration parameters for AutoCoDA-XL experiments
+
+experiment:
+  name: AutoCoDA-XL
+  description: 'Hierarchical Compute-Decision Agent for Diffusion Inference 2.0'
+  device: cpu  # Options: cpu, cuda, mps
+
+training:
+  epochs: 5
+  learning_rate: 0.001
+  batch_size: 32
+
+evaluation:
+  num_samples: 50
+  budgets: [20, 40, 60, 80, 100]
+
+preprocessing:
+  num_prompts: 100
+  source: 'synthetic'
+
+paths:
+  data: data/
+  models: models/
+  results: .research/iteration1/images/
