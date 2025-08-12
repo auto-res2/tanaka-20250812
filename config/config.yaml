@@ -1,0 +1,12 @@
+experiment:
+  obs_dim: 4
+  act_dim: 2
+  lr: 0.0003
+  timewarp_k: 3
+  device: "cuda"
+
+# Additional paths configuration
+paths:
+  data_dir: "data"
+  model_dir: "models"
+  image_dir: ".research/iteration1/images"
